@@ -14,6 +14,13 @@ o que você pediu.
 
 Este repositório guarda só as versões prontas para baixar. O código-fonte do OpenUse não está aqui. macOS e Linux vêm em breve.
 
+## O que ele faz
+
+- **Conversa** por voz ou texto, direto no avatar ou no chat.
+- **Usa o PC por você:** abre sites, terminais e programas do Windows no navegador do agente, que você acompanha no chat ou numa mini-tela por cima de tudo.
+- **Cria sites com movimento:** peça no chat e veja o cursor dele construir a página na sua frente. Depois, é só pedir as mudanças.
+- **Começa com uma IA grátis,** sem conta. Se preferir, use a sua: Claude Code, Codex, Gemini CLI, OpenCode ou outra da lista do chat.
+
 ## Instalar
 
 1. Baixe o ZIP na [página de versões](https://github.com/xbrunots/openuse-releases/releases) e extraia numa pasta.
@@ -30,11 +37,21 @@ Get-FileHash .\OpenUse-portable-*-win-x64.zip
 ## O PC precisa ter
 
 - Windows 10 ou 11 de 64 bits, com o WebView2 Runtime (já vem no Windows 11);
-- uma IA de linha de comando com a sua conta, como Claude Code, Codex, Gemini CLI ou OpenCode;
-- Chrome, Edge ou Brave e Node.js, para a IA usar o navegador;
+- Chrome, Edge ou Brave, para a IA usar o navegador;
+- [Node.js](https://nodejs.org), para a IA usar o navegador e para criar e conferir sites;
 - `adb`, só para controlar um celular Android.
 
 A voz usa pacotes que ficam no PC. Você escolhe quais baixar na Configuração inicial.
+
+## A IA grátis
+
+A OpenUse Gateway (free) já vem pronta, sem conta nem instalação. Antes de usar, vale saber:
+
+- O texto das conversas passa por provedores grátis, que podem guardá-lo e usá-lo em treino. Não envie senhas nem dados sigilosos.
+- Imagens da sua tela só vão a esses provedores se você permitir. As imagens que você anexa vão.
+- Os provedores têm limite de uso. Quando um para, outro assume; se todos pararem, é preciso esperar ou adicionar uma chave grátis sua.
+
+Tudo isso se ajusta em **Modelos grátis**, no menu do avatar. Com a sua própria conta em outra IA, as conversas não passam por esses provedores.
 
 ## Atualizar
 
@@ -46,5 +63,5 @@ Os seus dados ficam em `%LOCALAPPDATA%\OpenUse` e não mudam.
 
 ## Licenças de terceiros
 
-Os avisos e os textos das licenças vêm no ZIP, na pasta `licencas`. O pacote inclui o [OpenControl](https://github.com/JoshuaALawrence/OpenControl/tree/a0382bbc1ea635172065801d5b48c199444f67a0)
+Os avisos e os textos das licenças vêm no ZIP, na pasta `licencas`, e os da criação de sites, em `recursos/cinematic-web`. O pacote inclui o [OpenControl](https://github.com/JoshuaALawrence/OpenControl/tree/a0382bbc1ea635172065801d5b48c199444f67a0)
 (AGPL-3.0 ou posterior), que roda como um programa separado; o código-fonte dele está nesse endereço, no commit usado.
