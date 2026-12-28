@@ -16,16 +16,18 @@ Este repositório guarda só as versões prontas para baixar. O código-fonte do
 
 ## O que ele faz
 
-- **Conversa** por voz ou texto, direto no avatar ou no chat.
+- **Conversa** por voz ou texto, direto no avatar ou no chat. Dá para interromper falando.
 - **Usa o PC por você:** abre sites, terminais e programas do Windows no navegador do agente, que você acompanha no chat ou numa mini-tela por cima de tudo.
 - **Cria sites com movimento:** peça no chat e veja o cursor dele construir a página na sua frente. Depois, é só pedir as mudanças.
-- **Começa com uma IA grátis,** sem conta. Se preferir, use a sua: Claude Code, Codex, Gemini CLI, OpenCode ou outra da lista do chat.
+- **Atende no WhatsApp:** responde clientes, mostra produtos, marca horários e anota pedidos, sozinho ou com a sua aprovação.
+- **Junta os seus computadores:** veja e controle um PC pelo outro, com a mesma conta.
+- **Começa com uma IA grátis,** sem chave. Se preferir, use a sua: Claude Code, Codex, Gemini CLI, OpenCode ou outra da lista do chat.
 
 ## Instalar
 
 1. Baixe o ZIP na [página de versões](https://github.com/xbrunots/openuse-releases/releases) e extraia numa pasta.
 2. Abra o `OpenUse.exe`. Não tem instalador. Prefira uma pasta em que o Windows deixe gravar, como Documentos, para ele poder se atualizar.
-3. Na primeira vez, a Configuração inicial ajuda a escolher a IA, a voz, o nome do avatar e como chamá-lo. Ela também fica no menu.
+3. Na primeira vez, a Configuração inicial pede para entrar com uma conta do Google e ajuda a escolher a IA, a voz, o nome do avatar e como chamá-lo. Ela também fica no menu.
 4. Clique no avatar, aperte `Ctrl+Alt+O` ou, com a voz sempre ouvindo, diga o nome que você deu a ele.
 
 O programa não tem assinatura digital, e o Windows pode pedir confirmação ao abrir. Antes, compare o código SHA-256 do arquivo com o publicado na versão:
@@ -45,7 +47,7 @@ A voz usa pacotes que ficam no PC. Você escolhe quais baixar na Configuração 
 
 ## A IA grátis
 
-A OpenUse Gateway (free) já vem pronta, sem conta nem instalação. Antes de usar, vale saber:
+O OpenProvider já vem pronto, sem chave nem instalação. Antes de usar, vale saber:
 
 - O texto das conversas passa por provedores grátis, que podem guardá-lo e usá-lo em treino. Não envie senhas nem dados sigilosos.
 - Imagens da sua tela só vão a esses provedores se você permitir. As imagens que você anexa vão.
@@ -59,7 +61,7 @@ O OpenUse se atualiza sozinho: procura versões novas aqui a cada hora, confere 
 
 A versão 1.0.0 ainda não faz isso. Quem está nela precisa sair do OpenUse e trocar os arquivos da pasta pelos do ZIP mais recente, uma única vez.
 
-Os seus dados ficam em `%LOCALAPPDATA%\OpenUse` e não mudam.
+Os seus dados ficam em `%LOCALAPPDATA%\OpenUse` e não mudam. O que a conta guarda, e como apagar: [privacidade](https://conta.jocksoft.com/privacidade).
 
 ## Licenças de terceiros
 
