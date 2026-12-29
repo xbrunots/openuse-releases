@@ -19,6 +19,7 @@ Este repositório guarda só as versões prontas para baixar. O código-fonte do
 ## O que ele faz
 
 - **Tem três estilos e se veste para o seu dia:** Ghost, Dois Tons ou Lã, com a roupa que você montar ou a que combina com o tempo, o compromisso e o assunto.
+- **Lê QR Codes por você:** quando um cadastro pede para escanear um código com o celular, ele lê o código da tela e pergunta se abre no computador ou no seu celular.
 - **Conversa** por voz ou texto, direto no avatar ou no chat. Dá para interromper falando.
 - **Usa o PC por você:** abre sites, terminais e programas do Windows no navegador do agente, que você acompanha no chat ou numa mini-tela por cima de tudo.
 - **Cria sites com movimento:** peça no chat e veja o cursor dele construir a página na sua frente. Depois, é só pedir as mudanças.
