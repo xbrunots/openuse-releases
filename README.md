@@ -20,7 +20,7 @@ Este repositório guarda só as versões prontas para baixar. O código-fonte do
 - **Usa o PC por você:** abre sites, terminais e programas do Windows no navegador do agente, que você acompanha no chat ou numa mini-tela por cima de tudo.
 - **Cria sites com movimento:** peça no chat e veja o cursor dele construir a página na sua frente. Depois, é só pedir as mudanças.
 - **Atende no WhatsApp:** responde clientes, mostra produtos, marca horários e anota pedidos, sozinho ou com a sua aprovação.
-- **Junta os seus computadores:** veja e controle um PC pelo outro, com a mesma conta.
+- **Um avatar em cada aparelho:** cada um tem nome, cor, voz e histórico próprios, e os da mesma conta se veem, se controlam e pedem coisas uns aos outros.
 - **Começa com uma IA grátis,** sem chave. Se preferir, use a sua: Claude Code, Codex, Gemini CLI, OpenCode ou outra da lista do chat.
 
 ## Instalar
