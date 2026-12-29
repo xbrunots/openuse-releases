@@ -5,17 +5,20 @@
   </picture>
 </p>
 
-OpenUse é um avatar de IA que flutua na tela do Windows. Você fala ou digita, e ele usa o navegador e os programas do PC para fazer
+OpenUse é um avatar de IA que flutua na tela do Windows e do Mac. Você fala ou digita, e ele usa o navegador e os programas do PC para fazer
 o que você pediu.
 
-**[Baixar a versão mais recente](https://github.com/xbrunots/openuse-releases/releases/latest)** · [openuse.jocksoft.com](https://openuse.jocksoft.com)
+**Baixar a versão mais recente:** [Windows](https://github.com/xbrunots/openuse-releases/releases/latest/download/OpenUse-windows-portable.zip) (portable, ZIP) · [Mac com Apple Silicon](https://github.com/xbrunots/openuse-releases/releases/latest/download/OpenUse-macos.dmg) · [Mac com Intel](https://github.com/xbrunots/openuse-releases/releases/latest/download/OpenUse-macos-intel.dmg)
+
+[Todas as versões](https://github.com/xbrunots/openuse-releases/releases) · [openuse.jocksoft.com](https://openuse.jocksoft.com)
 
 ![OpenUse: você pede, ele faz no seu PC](img/capa.jpg)
 
-Este repositório guarda só as versões prontas para baixar. O código-fonte do OpenUse não está aqui. macOS e Linux vêm em breve.
+Este repositório guarda só as versões prontas para baixar. O código-fonte do OpenUse não está aqui. O app do celular sai pela Google Play e pela App Store, assim que as lojas aprovarem.
 
 ## O que ele faz
 
+- **Tem três estilos e se veste para o seu dia:** Ghost, Dois Tons ou Lã, com a roupa que você montar ou a que combina com o tempo, o compromisso e o assunto.
 - **Conversa** por voz ou texto, direto no avatar ou no chat. Dá para interromper falando.
 - **Usa o PC por você:** abre sites, terminais e programas do Windows no navegador do agente, que você acompanha no chat ou numa mini-tela por cima de tudo.
 - **Cria sites com movimento:** peça no chat e veja o cursor dele construir a página na sua frente. Depois, é só pedir as mudanças.
@@ -25,15 +28,19 @@ Este repositório guarda só as versões prontas para baixar. O código-fonte do
 
 ## Instalar
 
-1. Baixe o ZIP na [página de versões](https://github.com/xbrunots/openuse-releases/releases) e extraia numa pasta.
+No Windows:
+
+1. Baixe o ZIP e extraia numa pasta.
 2. Abra o `OpenUse.exe`. Não tem instalador. Prefira uma pasta em que o Windows deixe gravar, como Documentos, para ele poder se atualizar.
 3. Na primeira vez, a Configuração inicial pede para entrar com uma conta do Google e ajuda a escolher a IA, a voz, o nome do avatar e como chamá-lo. Ela também fica no menu.
 4. Clique no avatar, aperte `Ctrl+Alt+O` ou, com a voz sempre ouvindo, diga o nome que você deu a ele.
 
-O programa não tem assinatura digital, e o Windows pode pedir confirmação ao abrir. Antes, compare o código SHA-256 do arquivo com o publicado na versão:
+No Mac (macOS 14 ou mais novo): abra o `.dmg`, arraste o OpenUse para Aplicativos e abra. Esta versão ainda não tem a assinatura da Apple. Na primeira vez o macOS bloqueia: abra Ajustes do Sistema, Privacidade e Segurança, e escolha **Abrir Mesmo Assim**. No Mac, para atualizar, baixe o `.dmg` novo e troque o programa.
+
+No Windows o programa também não tem assinatura digital, e o sistema pode pedir confirmação ao abrir. Antes, compare o código SHA-256 do arquivo com o publicado na versão:
 
 ```powershell
-Get-FileHash .\OpenUse-portable-*-win-x64.zip
+Get-FileHash .\OpenUse-windows-portable.zip
 ```
 
 ## O PC precisa ter
@@ -57,7 +64,7 @@ Tudo isso se ajusta em **Modelos grátis**, no menu do avatar. Com a sua própri
 
 ## Atualizar
 
-O OpenUse se atualiza sozinho: procura versões novas aqui a cada hora, confere o pacote pelo SHA-256 e troca os arquivos quando você não está usando. Se a versão nova não abrir direito, ele volta para a anterior. Para atualizar na hora, clique com o botão direito no avatar e escolha **Procurar atualização**.
+No Windows, o OpenUse se atualiza sozinho: procura versões novas aqui a cada hora, confere o pacote pelo SHA-256 e troca os arquivos quando você não está usando. Se a versão nova não abrir direito, ele volta para a anterior. Para atualizar na hora, clique com o botão direito no avatar e escolha **Procurar atualização**.
 
 A versão 1.0.0 ainda não faz isso. Quem está nela precisa sair do OpenUse e trocar os arquivos da pasta pelos do ZIP mais recente, uma única vez.
 
