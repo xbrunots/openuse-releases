@@ -36,9 +36,9 @@ No Windows:
 3. Na primeira vez, a Configuração inicial pede para entrar com uma conta do Google e ajuda a escolher a IA, a voz, o nome do avatar e como chamá-lo. Ela também fica no menu.
 4. Clique no avatar, aperte `Ctrl+Alt+O` ou, com a voz sempre ouvindo, diga o nome que você deu a ele.
 
-No Mac (macOS 14 ou mais novo): abra o `.dmg`, arraste o OpenUse para Aplicativos e abra. Esta versão ainda não tem a assinatura da Apple. Na primeira vez o macOS bloqueia: abra Ajustes do Sistema, Privacidade e Segurança, e escolha **Abrir Mesmo Assim**. No Mac, para atualizar, baixe o `.dmg` novo e troque o programa.
+No Mac (macOS 14 ou mais novo): abra o `.dmg`, arraste o OpenUse para Aplicativos e abra. O programa é assinado e verificado pela Apple. Para atualizar, baixe o `.dmg` novo e troque o programa.
 
-No Windows o programa também não tem assinatura digital, e o sistema pode pedir confirmação ao abrir. Antes, compare o código SHA-256 do arquivo com o publicado na versão:
+No Windows o programa ainda não tem assinatura digital, e o sistema pode pedir confirmação ao abrir. Antes, compare o código SHA-256 do arquivo com o publicado na versão:
 
 ```powershell
 Get-FileHash .\OpenUse-windows-portable.zip
